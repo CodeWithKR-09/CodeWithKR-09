@@ -28,7 +28,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  ![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)(https://github.com/stats-organization/github-stats-extended)
+  <img src="https://github-stats-extended.vercel.app/api?username=CodeWithKR-09&theme=radical" />
 </p>
 
 ---
