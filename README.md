@@ -28,8 +28,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CodeWithKR-09&show_icons=true&theme=radial" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithKR-09&layout=compact&theme=radial" alt="Top Languages" width="48%" />
+  ![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)(https://github.com/stats-organization/github-stats-extended)
 </p>
 
 ---
