@@ -36,7 +36,7 @@
 
 ### 📫 Connect with Me
 <p align="left">
-  <a href="https://www.linkedin.com/in/kamalesh-ramu-s-v%20-5285b8415?utm_source=share_via&utm%20_content=profile&utm_medium=member_android" target="_blank">
+  <a href="https://www.linkedin.com/in/kamalesh-ramu-s-v-5285b8415/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:codewithkr26@gmail.com">
