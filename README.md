@@ -1,14 +1,13 @@
-# Hi there, I'm Kamalesh Ramu S V 👋
+# Hi there, I'm Kamalesh Ramu S V 
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=36BCF7&center=false&vCenter=true&width=435&lines=Full-Stack+Developer;Open-Source+Enthusiast;Student+Developer;Web+Developer;Data+Science+Enthusiast;Self-taught+Developer" alt="Typing SVG" />
 </p>
 
 ### 🔭 About Me
-- 🔭 I’m currently working on **Project TIM(Touchless Interactive Menu)**
-- 🌱 I’m currently learning **Artificial Intelligence & Machine Learning**
-- 👯 I’m looking to collaborate on **AI related projects**
-- 💬 Ask me about **Development & Deployment (D&D)**
+-  I’m currently learning **Artificial Intelligence & Machine Learning**
+-  I’m looking to collaborate on **AI related projects**
+-  Ask me about **Development & Deployment (D&D)**
 
 ---
 
